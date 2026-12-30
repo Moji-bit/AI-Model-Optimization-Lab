@@ -38,6 +38,6 @@ Educational prototype; not a production or accredited training application. The 
 
 [Moji-bit](https://github.com/Moji-bit) · [Mojora AI](https://mojora.ai) · [AI knowledge portal](https://mojora.ai/wissen)
 
-## Source licensing
+## License
 
-The original third-party license notices apply to their components. A separate license choice for the newly written application source is pending owner approval.
+The newly written application source and documentation are available under the [MIT License](LICENSE), to the extent rights are held by the project owner. Third-party components retain their original licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No rights are granted to university materials or other third-party works beyond their respective licenses.
